@@ -1,0 +1,54 @@
+/* ===== Scientific Keypad ===== */
+.scientific-keypad {
+  gap: 4px;
+}
+
+.sci-top-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.sci-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 4px;
+  min-height: 0;
+}
+
+/* Scientific buttons are smaller */
+.btn.sci,
+.btn.sci-mode {
+  font-size: clamp(11px, 2.8vw, 14px);
+  font-weight: 500;
+  background: var(--btn-sci);
+  color: var(--text);
+  border-radius: 8px;
+}
+
+.btn.sci:active,
+.btn.sci-mode:active {
+  background: var(--btn-sci-active);
+}
+
+.btn.sci-mode {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* In scientific mode the number/op buttons still use 6-col grid but we place them accordingly */
+.scientific-keypad .btn.num,
+.scientific-keypad .btn.func,
+.scientific-keypad .btn.op,
+.scientific-keypad .btn.equals,
+.scientific-keypad .btn.mem {
+  font-size: clamp(14px, 3.8vw, 18px);
+}
+
+.scientific-keypad .btn.equals {
+  grid-row: span 2;
+  font-size: clamp(18px, 5vw, 24px);
+}

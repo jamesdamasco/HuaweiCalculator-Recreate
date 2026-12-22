@@ -1,0 +1,62 @@
+/* ===== Light Theme (default Huawei-inspired) ===== */
+:root,
+[data-theme="light"] {
+  --bg: #ffffff;
+  --surface: #f5f5f5;
+  --surface-2: #ebebeb;
+  --border: #e0e0e0;
+  --text: #1a1a1a;
+  --text-secondary: #757575;
+  --text-tertiary: #9e9e9e;
+  --accent: #007dff;
+  --accent-dark: #0066d6;
+  --accent-soft: rgba(0, 125, 255, 0.12);
+  --btn-num: #f0f0f0;
+  --btn-num-active: #e0e0e0;
+  --btn-func: #e8e8e8;
+  --btn-func-active: #d8d8d8;
+  --btn-sci: #f0f0f0;
+  --btn-sci-active: #e0e0e0;
+}
+
+/* ===== Dark Theme ===== */
+[data-theme="dark"] {
+  --bg: #121212;
+  --surface: #1e1e1e;
+  --surface-2: #2a2a2a;
+  --border: #333333;
+  --text: #f0f0f0;
+  --text-secondary: #a0a0a0;
+  --text-tertiary: #707070;
+  --accent: #3b9eff;
+  --accent-dark: #2b8eef;
+  --accent-soft: rgba(59, 158, 255, 0.18);
+  --btn-num: #2c2c2c;
+  --btn-num-active: #3a3a3a;
+  --btn-func: #252525;
+  --btn-func-active: #333333;
+  --btn-sci: #2c2c2c;
+  --btn-sci-active: #3a3a3a;
+}
+
+/* System preference fallback when no explicit theme */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212;
+    --surface: #1e1e1e;
+    --surface-2: #2a2a2a;
+    --border: #333333;
+    --text: #f0f0f0;
+    --text-secondary: #a0a0a0;
+    --text-tertiary: #707070;
+    --accent: #3b9eff;
+    --accent-dark: #2b8eef;
+    --accent-soft: rgba(59, 158, 255, 0.18);
+    --btn-num: #2c2c2c;
+    --btn-num-active: #3a3a3a;
+    --btn-func: #252525;
+    --btn-func-active: #333333;
+    --btn-sci: #2c2c2c;
+    --btn-sci-active: #3a3a3a;
+  }
+}
