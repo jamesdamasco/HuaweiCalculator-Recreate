@@ -1,322 +1,339 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#ffffff" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>Huawei Calculator</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/calculator.css" />
-  <link rel="stylesheet" href="css/scientific.css" />
-  <link rel="stylesheet" href="css/themes.css" />
-  <link rel="stylesheet" href="css/responsive.css" />
-  <link rel="stylesheet" href="css/utilities.css" />
-  <link rel="stylesheet" href="css/animations.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <title>Huawei Calculator</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/calculator.css" />
+    <link rel="stylesheet" href="css/scientific.css" />
+    <link rel="stylesheet" href="css/themes.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/utilities.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+
+    <link rel="icon" href="assets/icons/huawei-logo.svg" type="image/svg" />
+    <link rel="shortcut icon" href="assets/icons/huawei-logo.svg" type="image/svg" />
+
 </head>
+
 <body>
-  <div id="app" class="app">
-    <!-- Header / Toolbar -->
-    <header class="app-header">
-      <button id="btn-history" class="icon-btn" aria-label="History" title="History">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6a7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.954 8.954 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></svg>
-      </button>
-      <div class="header-tabs">
-        <button id="tab-basic" class="tab active" data-mode="basic">Basic</button>
-        <button id="tab-scientific" class="tab" data-mode="scientific">Scientific</button>
-        <button id="tab-tools" class="tab" data-mode="tools">Tools</button>
-      </div>
-      <button id="btn-settings" class="icon-btn" aria-label="Settings" title="Settings">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19.14 12.94c.04-.31.06-.63.06-.94 0-.31-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></svg>
-      </button>
-    </header>
+    <div id="app" class="app">
+        <!-- Header / Toolbar -->
+        <header class="app-header">
+            <button id="btn-history" class="icon-btn" aria-label="History" title="History">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path
+                        d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6a7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.954 8.954 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z" />
+                </svg>
+            </button>
+            <div class="header-tabs">
+                <button id="tab-basic" class="tab active" data-mode="basic">Basic</button>
+                <button id="tab-scientific" class="tab" data-mode="scientific">Scientific</button>
+                <button id="tab-tools" class="tab" data-mode="tools">Tools</button>
+            </div>
+            <button id="btn-settings" class="icon-btn" aria-label="Settings" title="Settings">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path
+                        d="M19.14 12.94c.04-.31.06-.63.06-.94 0-.31-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z" />
+                </svg>
+            </button>
+        </header>
 
-    <!-- Main Calculator View -->
-    <main id="main-view" class="main-view">
-      <!-- Display -->
-      <section class="display-area" id="display-area">
-        <div class="expression" id="expression" aria-live="polite"></div>
-        <div class="result" id="result" aria-live="polite">0</div>
-        <div class="memory-indicator" id="memory-indicator" hidden>M</div>
-      </section>
+        <!-- Main Calculator View -->
+        <main id="main-view" class="main-view">
+            <!-- Display -->
+            <section class="display-area" id="display-area">
+                <div class="expression" id="expression" aria-live="polite"></div>
+                <div class="result" id="result" aria-live="polite">0</div>
+                <div class="memory-indicator" id="memory-indicator" hidden>M</div>
+            </section>
 
-      <!-- Basic Keypad -->
-      <section id="basic-keypad" class="keypad basic-keypad">
-        <div class="memory-row">
-          <button class="btn mem" data-action="mc">mc</button>
-          <button class="btn mem" data-action="mplus">m+</button>
-          <button class="btn mem" data-action="mminus">m−</button>
-          <button class="btn mem" data-action="mr">mr</button>
-        </div>
-        <div class="keypad-grid">
-          <button class="btn func" data-action="clear">C</button>
-          <button class="btn func" data-action="divide">÷</button>
-          <button class="btn func" data-action="multiply">×</button>
-          <button class="btn func" data-action="backspace">⌫</button>
+            <!-- Basic Keypad -->
+            <section id="basic-keypad" class="keypad basic-keypad">
+                <div class="memory-row">
+                    <button class="btn mem" data-action="mc">mc</button>
+                    <button class="btn mem" data-action="mplus">m+</button>
+                    <button class="btn mem" data-action="mminus">m−</button>
+                    <button class="btn mem" data-action="mr">mr</button>
+                </div>
+                <div class="keypad-grid">
+                    <button class="btn func" data-action="clear">C</button>
+                    <button class="btn func" data-action="divide">÷</button>
+                    <button class="btn func" data-action="multiply">×</button>
+                    <button class="btn func" data-action="backspace">⌫</button>
 
-          <button class="btn num" data-value="7">7</button>
-          <button class="btn num" data-value="8">8</button>
-          <button class="btn num" data-value="9">9</button>
-          <button class="btn op" data-action="subtract">−</button>
+                    <button class="btn num" data-value="7">7</button>
+                    <button class="btn num" data-value="8">8</button>
+                    <button class="btn num" data-value="9">9</button>
+                    <button class="btn op" data-action="subtract">−</button>
 
-          <button class="btn num" data-value="4">4</button>
-          <button class="btn num" data-value="5">5</button>
-          <button class="btn num" data-value="6">6</button>
-          <button class="btn op" data-action="add">+</button>
+                    <button class="btn num" data-value="4">4</button>
+                    <button class="btn num" data-value="5">5</button>
+                    <button class="btn num" data-value="6">6</button>
+                    <button class="btn op" data-action="add">+</button>
 
-          <button class="btn num" data-value="1">1</button>
-          <button class="btn num" data-value="2">2</button>
-          <button class="btn num" data-value="3">3</button>
-          <button class="btn equals" data-action="equals">=</button>
+                    <button class="btn num" data-value="1">1</button>
+                    <button class="btn num" data-value="2">2</button>
+                    <button class="btn num" data-value="3">3</button>
+                    <button class="btn equals" data-action="equals">=</button>
 
-          <button class="btn func" data-action="percent">%</button>
-          <button class="btn num" data-value="0">0</button>
-          <button class="btn num" data-value=".">.</button>
-        </div>
-      </section>
+                    <button class="btn func" data-action="percent">%</button>
+                    <button class="btn num" data-value="0">0</button>
+                    <button class="btn num" data-value=".">.</button>
+                </div>
+            </section>
 
-      <!-- Scientific Keypad (hidden by default) -->
-      <section id="scientific-keypad" class="keypad scientific-keypad" hidden>
-        <div class="sci-top-row">
-          <button class="btn sci-mode" id="btn-deg" data-action="toggle-angle">DEG</button>
-          <button class="btn sci" data-action="sin">sin</button>
-          <button class="btn sci" data-action="cos">cos</button>
-          <button class="btn sci" data-action="tan">tan</button>
-          <button class="btn sci" data-action="ln">ln</button>
-          <button class="btn sci" data-action="log">log</button>
-        </div>
-        <div class="sci-grid">
-          <button class="btn sci" data-action="asin">sin⁻¹</button>
-          <button class="btn sci" data-action="acos">cos⁻¹</button>
-          <button class="btn sci" data-action="atan">tan⁻¹</button>
-          <button class="btn sci" data-action="sqrt">√</button>
-          <button class="btn sci" data-action="cbrt">∛</button>
-          <button class="btn sci" data-action="square">x²</button>
+            <!-- Scientific Keypad (hidden by default) -->
+            <section id="scientific-keypad" class="keypad scientific-keypad" hidden>
+                <div class="sci-top-row">
+                    <button class="btn sci-mode" id="btn-deg" data-action="toggle-angle">DEG</button>
+                    <button class="btn sci" data-action="sin">sin</button>
+                    <button class="btn sci" data-action="cos">cos</button>
+                    <button class="btn sci" data-action="tan">tan</button>
+                    <button class="btn sci" data-action="ln">ln</button>
+                    <button class="btn sci" data-action="log">log</button>
+                </div>
+                <div class="sci-grid">
+                    <button class="btn sci" data-action="asin">sin⁻¹</button>
+                    <button class="btn sci" data-action="acos">cos⁻¹</button>
+                    <button class="btn sci" data-action="atan">tan⁻¹</button>
+                    <button class="btn sci" data-action="sqrt">√</button>
+                    <button class="btn sci" data-action="cbrt">∛</button>
+                    <button class="btn sci" data-action="square">x²</button>
 
-          <button class="btn sci" data-action="cube">x³</button>
-          <button class="btn sci" data-action="power">xʸ</button>
-          <button class="btn sci" data-action="reciprocal">1/x</button>
-          <button class="btn sci" data-action="exp">eˣ</button>
-          <button class="btn sci" data-action="pow10">10ˣ</button>
-          <button class="btn sci" data-action="factorial">x!</button>
+                    <button class="btn sci" data-action="cube">x³</button>
+                    <button class="btn sci" data-action="power">xʸ</button>
+                    <button class="btn sci" data-action="reciprocal">1/x</button>
+                    <button class="btn sci" data-action="exp">eˣ</button>
+                    <button class="btn sci" data-action="pow10">10ˣ</button>
+                    <button class="btn sci" data-action="factorial">x!</button>
 
-          <button class="btn sci" data-action="abs">|x|</button>
-          <button class="btn sci" data-action="mod">mod</button>
-          <button class="btn sci" data-action="pi">π</button>
-          <button class="btn sci" data-action="e">e</button>
-          <button class="btn sci" data-action="open-paren">(</button>
-          <button class="btn sci" data-action="close-paren">)</button>
+                    <button class="btn sci" data-action="abs">|x|</button>
+                    <button class="btn sci" data-action="mod">mod</button>
+                    <button class="btn sci" data-action="pi">π</button>
+                    <button class="btn sci" data-action="e">e</button>
+                    <button class="btn sci" data-action="open-paren">(</button>
+                    <button class="btn sci" data-action="close-paren">)</button>
 
-          <button class="btn func" data-action="clear">C</button>
-          <button class="btn func" data-action="divide">÷</button>
-          <button class="btn func" data-action="multiply">×</button>
-          <button class="btn func" data-action="backspace">⌫</button>
+                    <button class="btn func" data-action="clear">C</button>
+                    <button class="btn func" data-action="divide">÷</button>
+                    <button class="btn func" data-action="multiply">×</button>
+                    <button class="btn func" data-action="backspace">⌫</button>
 
-          <button class="btn num" data-value="7">7</button>
-          <button class="btn num" data-value="8">8</button>
-          <button class="btn num" data-value="9">9</button>
-          <button class="btn op" data-action="subtract">−</button>
+                    <button class="btn num" data-value="7">7</button>
+                    <button class="btn num" data-value="8">8</button>
+                    <button class="btn num" data-value="9">9</button>
+                    <button class="btn op" data-action="subtract">−</button>
 
-          <button class="btn num" data-value="4">4</button>
-          <button class="btn num" data-value="5">5</button>
-          <button class="btn num" data-value="6">6</button>
-          <button class="btn op" data-action="add">+</button>
+                    <button class="btn num" data-value="4">4</button>
+                    <button class="btn num" data-value="5">5</button>
+                    <button class="btn num" data-value="6">6</button>
+                    <button class="btn op" data-action="add">+</button>
 
-          <button class="btn num" data-value="1">1</button>
-          <button class="btn num" data-value="2">2</button>
-          <button class="btn num" data-value="3">3</button>
-          <button class="btn equals" data-action="equals">=</button>
+                    <button class="btn num" data-value="1">1</button>
+                    <button class="btn num" data-value="2">2</button>
+                    <button class="btn num" data-value="3">3</button>
+                    <button class="btn equals" data-action="equals">=</button>
 
-          <button class="btn func" data-action="percent">%</button>
-          <button class="btn num" data-value="0">0</button>
-          <button class="btn num" data-value=".">.</button>
-          <button class="btn mem" data-action="mr">mr</button>
-        </div>
-      </section>
-    </main>
+                    <button class="btn func" data-action="percent">%</button>
+                    <button class="btn num" data-value="0">0</button>
+                    <button class="btn num" data-value=".">.</button>
+                    <button class="btn mem" data-action="mr">mr</button>
+                </div>
+            </section>
+        </main>
 
-    <!-- Tools View -->
-    <section id="tools-view" class="tools-view" hidden>
-      <div class="tools-nav">
-        <button class="tool-tab active" data-tool="percentage">Percentage</button>
-        <button class="tool-tab" data-tool="converter">Unit Converter</button>
-        <button class="tool-tab" data-tool="currency">Currency</button>
-        <button class="tool-tab" data-tool="date">Date</button>
-      </div>
+        <!-- Tools View -->
+        <section id="tools-view" class="tools-view" hidden>
+            <div class="tools-nav">
+                <button class="tool-tab active" data-tool="percentage">Percentage</button>
+                <button class="tool-tab" data-tool="converter">Unit Converter</button>
+                <button class="tool-tab" data-tool="currency">Currency</button>
+                <button class="tool-tab" data-tool="date">Date</button>
+            </div>
 
-      <!-- Percentage Calculator -->
-      <div id="tool-percentage" class="tool-panel active">
-        <h3>Percentage Calculator</h3>
-        <div class="form-group">
-          <label>What is</label>
-          <input type="number" id="pct-value" placeholder="15" step="any" />
-          <label>% of</label>
-          <input type="number" id="pct-of" placeholder="500" step="any" />
-          <button class="btn primary" id="pct-calc">Calculate</button>
-          <div class="tool-result" id="pct-result">—</div>
-        </div>
-        <div class="form-group">
-          <label>Increase / Decrease</label>
-          <input type="number" id="pct-base" placeholder="Base amount" step="any" />
-          <input type="number" id="pct-change" placeholder="% change" step="any" />
-          <div class="btn-row">
-            <button class="btn" id="pct-increase">+ Increase</button>
-            <button class="btn" id="pct-decrease">− Decrease</button>
-          </div>
-          <div class="tool-result" id="pct-change-result">—</div>
-        </div>
-      </div>
+            <!-- Percentage Calculator -->
+            <div id="tool-percentage" class="tool-panel active">
+                <h3>Percentage Calculator</h3>
+                <div class="form-group">
+                    <label>What is</label>
+                    <input type="number" id="pct-value" placeholder="15" step="any" />
+                    <label>% of</label>
+                    <input type="number" id="pct-of" placeholder="500" step="any" />
+                    <button class="btn primary" id="pct-calc">Calculate</button>
+                    <div class="tool-result" id="pct-result">—</div>
+                </div>
+                <div class="form-group">
+                    <label>Increase / Decrease</label>
+                    <input type="number" id="pct-base" placeholder="Base amount" step="any" />
+                    <input type="number" id="pct-change" placeholder="% change" step="any" />
+                    <div class="btn-row">
+                        <button class="btn" id="pct-increase">+ Increase</button>
+                        <button class="btn" id="pct-decrease">− Decrease</button>
+                    </div>
+                    <div class="tool-result" id="pct-change-result">—</div>
+                </div>
+            </div>
 
-      <!-- Unit Converter -->
-      <div id="tool-converter" class="tool-panel">
-        <h3>Unit Converter</h3>
-        <select id="unit-category">
-          <option value="length">Length</option>
-          <option value="weight">Weight</option>
-          <option value="temperature">Temperature</option>
-          <option value="area">Area</option>
-          <option value="volume">Volume</option>
-          <option value="speed">Speed</option>
-          <option value="time">Time</option>
-          <option value="data">Data Storage</option>
-        </select>
-        <div class="converter-row">
-          <input type="number" id="unit-from-value" placeholder="0" step="any" />
-          <select id="unit-from"></select>
-        </div>
-        <button class="btn icon-only" id="unit-swap" aria-label="Swap units">⇄</button>
-        <div class="converter-row">
-          <input type="number" id="unit-to-value" placeholder="0" step="any" readonly />
-          <select id="unit-to"></select>
-        </div>
-      </div>
+            <!-- Unit Converter -->
+            <div id="tool-converter" class="tool-panel">
+                <h3>Unit Converter</h3>
+                <select id="unit-category">
+                    <option value="length">Length</option>
+                    <option value="weight">Weight</option>
+                    <option value="temperature">Temperature</option>
+                    <option value="area">Area</option>
+                    <option value="volume">Volume</option>
+                    <option value="speed">Speed</option>
+                    <option value="time">Time</option>
+                    <option value="data">Data Storage</option>
+                </select>
+                <div class="converter-row">
+                    <input type="number" id="unit-from-value" placeholder="0" step="any" />
+                    <select id="unit-from"></select>
+                </div>
+                <button class="btn icon-only" id="unit-swap" aria-label="Swap units">⇄</button>
+                <div class="converter-row">
+                    <input type="number" id="unit-to-value" placeholder="0" step="any" readonly />
+                    <select id="unit-to"></select>
+                </div>
+            </div>
 
-      <!-- Currency Converter -->
-      <div id="tool-currency" class="tool-panel">
-        <h3>Currency Converter</h3>
-        <div class="currency-status" id="currency-status">Loading rates…</div>
-        <div class="converter-row">
-          <input type="number" id="curr-from-value" placeholder="1" step="any" value="1" />
-          <select id="curr-from">
-            <option value="USD">USD</option>
-            <option value="EUR">EUR</option>
-            <option value="GBP">GBP</option>
-            <option value="JPY">JPY</option>
-            <option value="CNY">CNY</option>
-            <option value="PHP">PHP</option>
-            <option value="KRW">KRW</option>
-            <option value="SGD">SGD</option>
-            <option value="AUD">AUD</option>
-            <option value="CAD">CAD</option>
-            <option value="INR">INR</option>
-          </select>
-        </div>
-        <button class="btn icon-only" id="curr-swap" aria-label="Swap currencies">⇄</button>
-        <div class="converter-row">
-          <input type="number" id="curr-to-value" placeholder="0" step="any" readonly />
-          <select id="curr-to">
-            <option value="PHP">PHP</option>
-            <option value="USD">USD</option>
-            <option value="EUR">EUR</option>
-            <option value="GBP">GBP</option>
-            <option value="JPY">JPY</option>
-            <option value="CNY">CNY</option>
-            <option value="KRW">KRW</option>
-            <option value="SGD">SGD</option>
-            <option value="AUD">AUD</option>
-            <option value="CAD">CAD</option>
-            <option value="INR">INR</option>
-          </select>
-        </div>
-        <button class="btn primary" id="curr-refresh">Refresh Rates</button>
-        <div class="tool-meta" id="curr-updated"></div>
-      </div>
+            <!-- Currency Converter -->
+            <div id="tool-currency" class="tool-panel">
+                <h3>Currency Converter</h3>
+                <div class="currency-status" id="currency-status">Loading rates…</div>
+                <div class="converter-row">
+                    <input type="number" id="curr-from-value" placeholder="1" step="any" value="1" />
+                    <select id="curr-from">
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="GBP">GBP</option>
+                        <option value="JPY">JPY</option>
+                        <option value="CNY">CNY</option>
+                        <option value="PHP">PHP</option>
+                        <option value="KRW">KRW</option>
+                        <option value="SGD">SGD</option>
+                        <option value="AUD">AUD</option>
+                        <option value="CAD">CAD</option>
+                        <option value="INR">INR</option>
+                    </select>
+                </div>
+                <button class="btn icon-only" id="curr-swap" aria-label="Swap currencies">⇄</button>
+                <div class="converter-row">
+                    <input type="number" id="curr-to-value" placeholder="0" step="any" readonly />
+                    <select id="curr-to">
+                        <option value="PHP">PHP</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="GBP">GBP</option>
+                        <option value="JPY">JPY</option>
+                        <option value="CNY">CNY</option>
+                        <option value="KRW">KRW</option>
+                        <option value="SGD">SGD</option>
+                        <option value="AUD">AUD</option>
+                        <option value="CAD">CAD</option>
+                        <option value="INR">INR</option>
+                    </select>
+                </div>
+                <button class="btn primary" id="curr-refresh">Refresh Rates</button>
+                <div class="tool-meta" id="curr-updated"></div>
+            </div>
 
-      <!-- Date Calculator -->
-      <div id="tool-date" class="tool-panel">
-        <h3>Date Calculator</h3>
-        <div class="form-group">
-          <label>From</label>
-          <input type="date" id="date-from" />
-          <label>To</label>
-          <input type="date" id="date-to" />
-          <button class="btn primary" id="date-diff">Days Between</button>
-          <div class="tool-result" id="date-diff-result">—</div>
-        </div>
-        <div class="form-group">
-          <label>Start Date</label>
-          <input type="date" id="date-start" />
-          <label>Add / Subtract Days</label>
-          <input type="number" id="date-days" placeholder="Days" />
-          <div class="btn-row">
-            <button class="btn" id="date-add">Add Days</button>
-            <button class="btn" id="date-sub">Subtract Days</button>
-          </div>
-          <div class="tool-result" id="date-result">—</div>
-        </div>
-      </div>
-    </section>
+            <!-- Date Calculator -->
+            <div id="tool-date" class="tool-panel">
+                <h3>Date Calculator</h3>
+                <div class="form-group">
+                    <label>From</label>
+                    <input type="date" id="date-from" />
+                    <label>To</label>
+                    <input type="date" id="date-to" />
+                    <button class="btn primary" id="date-diff">Days Between</button>
+                    <div class="tool-result" id="date-diff-result">—</div>
+                </div>
+                <div class="form-group">
+                    <label>Start Date</label>
+                    <input type="date" id="date-start" />
+                    <label>Add / Subtract Days</label>
+                    <input type="number" id="date-days" placeholder="Days" />
+                    <div class="btn-row">
+                        <button class="btn" id="date-add">Add Days</button>
+                        <button class="btn" id="date-sub">Subtract Days</button>
+                    </div>
+                    <div class="tool-result" id="date-result">—</div>
+                </div>
+            </div>
+        </section>
 
-    <!-- History Panel -->
-    <aside id="history-panel" class="history-panel" aria-hidden="true">
-      <div class="history-header">
-        <h2>History</h2>
-        <button id="history-clear" class="btn text">Clear All</button>
-        <button id="history-close" class="icon-btn" aria-label="Close">✕</button>
-      </div>
-      <ul id="history-list" class="history-list"></ul>
-    </aside>
+        <!-- History Panel -->
+        <aside id="history-panel" class="history-panel" aria-hidden="true">
+            <div class="history-header">
+                <h2>History</h2>
+                <button id="history-clear" class="btn text">Clear All</button>
+                <button id="history-close" class="icon-btn" aria-label="Close">✕</button>
+            </div>
+            <ul id="history-list" class="history-list"></ul>
+        </aside>
 
-    <!-- Settings Panel -->
-    <aside id="settings-panel" class="settings-panel" aria-hidden="true">
-      <div class="settings-header">
-        <h2>Settings</h2>
-        <button id="settings-close" class="icon-btn" aria-label="Close">✕</button>
-      </div>
-      <div class="settings-body">
-        <div class="setting-item">
-          <label>Theme</label>
-          <select id="setting-theme">
-            <option value="system">System</option>
-            <option value="light">Light</option>
-            <option value="dark">Dark</option>
-          </select>
-        </div>
-        <div class="setting-item">
-          <label>Button Sound</label>
-          <input type="checkbox" id="setting-sound" />
-        </div>
-        <div class="setting-item">
-          <label>Haptic Feedback</label>
-          <input type="checkbox" id="setting-haptic" checked />
-        </div>
-        <div class="setting-item">
-          <label>Decimal Precision</label>
-          <select id="setting-precision">
-            <option value="auto">Auto</option>
-            <option value="2">2</option>
-            <option value="4">4</option>
-            <option value="6">6</option>
-            <option value="8">8</option>
-            <option value="10">10</option>
-          </select>
-        </div>
-        <div class="setting-item">
-          <label>Angle Mode</label>
-          <select id="setting-angle">
-            <option value="deg">Degrees</option>
-            <option value="rad">Radians</option>
-          </select>
-        </div>
-        <button class="btn danger" id="setting-clear-data">Clear All Stored Data</button>
-        <p class="app-info">Huawei Calculator Recreation<br>Developer: James Damasco<br>HTML5 · CSS3 · Vanilla JS</p>
-      </div>
-    </aside>
+        <!-- Settings Panel -->
+        <aside id="settings-panel" class="settings-panel" aria-hidden="true">
+            <div class="settings-header">
+                <h2>Settings</h2>
+                <button id="settings-close" class="icon-btn" aria-label="Close">✕</button>
+            </div>
+            <div class="settings-body">
+                <div class="setting-item">
+                    <label>Theme</label>
+                    <select id="setting-theme">
+                        <option value="system">System</option>
+                        <option value="light">Light</option>
+                        <option value="dark">Dark</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label>Button Sound</label>
+                    <input type="checkbox" id="setting-sound" />
+                </div>
+                <div class="setting-item">
+                    <label>Haptic Feedback</label>
+                    <input type="checkbox" id="setting-haptic" checked />
+                </div>
+                <div class="setting-item">
+                    <label>Decimal Precision</label>
+                    <select id="setting-precision">
+                        <option value="auto">Auto</option>
+                        <option value="2">2</option>
+                        <option value="4">4</option>
+                        <option value="6">6</option>
+                        <option value="8">8</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label>Angle Mode</label>
+                    <select id="setting-angle">
+                        <option value="deg">Degrees</option>
+                        <option value="rad">Radians</option>
+                    </select>
+                </div>
+                <button class="btn danger" id="setting-clear-data">Clear All Stored Data</button>
+                <p class="app-info">Huawei Calculator Recreation<br>Developer: James Damasco<br>HTML5 · CSS3 · Vanilla
+                    JS</p>
+            </div>
+        </aside>
 
-    <div id="overlay" class="overlay" hidden></div>
-  </div>
+        <div id="overlay" class="overlay" hidden></div>
+    </div>
 
-  <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
+
 </html>
