@@ -1,0 +1,27 @@
+/* Button press ripple-ish feedback */
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity 0.25s;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.btn:active::after {
+  opacity: 0.08;
+}
+
+/* Panel slide already handled in style.css */
+
+/* Subtle fade for result updates */
+@keyframes resultPop {
+  0% { opacity: 0.6; transform: scale(0.98); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.result.updated {
+  animation: resultPop 0.18s ease;
+}
